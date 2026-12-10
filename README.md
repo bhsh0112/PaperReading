@@ -12,6 +12,7 @@ Start with the [categorized paper index](papers/index.md). This branch maintains
 | `papers/` | One directory per paper, containing the original paper and `note.md`. |
 | `srcs/` | Source code explicitly requested for archiving. |
 | `paper-writing-notebook.md` | A notebook of academic writing examples and writing insights. |
+| [`Thinkings.md`](Thinkings.md) | Hypotheses to validate and potential paper research ideas, with their supporting evidence. |
 | `research-reflections.md` | Personal reflections on research, including broader perspectives and understanding. |
 | [`SKILL.md`](SKILL.md) | The evolving paper reading and recording workflow. |
 | `README.md` | Repository structure and maintenance conventions, in English followed by Chinese. |
@@ -42,6 +43,10 @@ Maintain `paper-writing-notebook.md` from content explicitly supplied or designa
 
 Do not treat a personal extension as a claim from the source paper or assume that the original citations support it.
 
+## Hypotheses and research ideas
+
+Maintain [Thinkings.md](Thinkings.md) in two parts: (1) conclusions to validate, recording the source paper, necessary paper content, and the hypothesis itself; (2) potential paper research ideas, recording the idea and the evidence that motivated it, with citations when needed. Separate established paper findings from personal hypotheses and assistant suggestions. Keep stable H/I IDs and validation status. The `main` branch contains the structure; `shanhao` contains actual entries. Broader views on doing research belong in `research-reflections.md`.
+
 ## Research reflections
 
 Maintain `research-reflections.md` as the reader's **Research Reflections** notebook. Record broader research understanding and perspectives supplied by the reader. Preserve the reader's intended meaning and distinguish their views from assistant commentary.
@@ -70,6 +75,7 @@ Use four research-question categories: visual representations and knowledge tran
 | `papers/` | 每篇论文一个独立目录，存放论文原文与 `note.md`。 |
 | `srcs/` | 仅存放明确要求归档的源码。 |
 | `paper-writing-notebook.md` | 论文写作积累本，记录写作原句、心得与拓展想法。 |
+| [`Thinkings.md`](Thinkings.md) | 待验证结论与潜在论文研究 idea，记录想法及其来源依据。 |
 | `research-reflections.md` | 科研思考录，记录对科研的宏观理解与认识。 |
 | [`SKILL.md`](SKILL.md) | 持续维护的论文阅读与记录工作流。 |
 | `README.md` | 仓库结构与维护约定，先英文、后中文。 |
@@ -99,6 +105,10 @@ Use four research-question categories: visual representations and knowledge tran
 - 助手分析或建议改写，如收录则单独标明。
 
 不把用户的拓展想法归为原论文观点，也不默认原句所引文献能够支撑新增表述。
+
+## 待验证结论与研究想法
+
+[Thinkings.md](Thinkings.md) 分为两部分：①有待验证的结论，记录想法出处（论文名及必要论文内容）和待验证结论；②可能发展成论文的研究 idea，记录想法本身及产生依据，必要时引用论文。区分论文已知发现、个人推论与助手建议，使用稳定的 H/I 编号并维护验证状态。`main` 保留结构，`shanhao` 维护真实条目；对科研的宏观认识仍记入 `research-reflections.md`。
 
 ## 科研思考录
 
