@@ -2,17 +2,20 @@
 
 A personal repository for paper reading, academic writing, and research reflections.
 
+Start with the [categorized paper index](papers/index.md). This branch contains a fictional index example; actual reading records live on [shanhao](https://github.com/bhsh0112/PaperReading/tree/shanhao).
+
 ## Repository structure
 
 | Path | Purpose |
 | --- | --- |
+| [`papers/index.md`](papers/index.md) | Categorized paper navigation with one-sentence descriptions and folder links. |
 | `papers/` | One directory per paper, containing the original paper and `note.md`. |
 | `srcs/` | Source code explicitly requested for archiving. |
 | `paper-writing-notebook.md` | A notebook of academic writing examples and writing insights. |
 | `research-reflections.md` | Personal reflections on research, including broader perspectives and understanding. |
 | `README.md` | Repository structure and maintenance conventions, in English followed by Chinese. |
 
-The two directories initially contain only `.gitkeep` placeholders. The two notebooks are initially empty.
+This branch provides an index example and an empty sample note. The two notebooks remain empty.
 
 ## Paper reading workflow
 
@@ -42,9 +45,9 @@ Do not treat a personal extension as a claim from the source paper or assume tha
 
 Maintain `research-reflections.md` as the reader's **Research Reflections** notebook. Record broader research understanding and perspectives supplied by the reader. Preserve the reader's intended meaning and distinguish their views from assistant commentary.
 
-## Initialization scope
+## Index maintenance
 
-This initial setup creates only the repository structure, empty notebooks, and this README. It does not import existing papers, notes, source code, writing entries, or research reflections.
+Use four research-question categories: visual representations and knowledge transfer; driving reasoning and causal validation; planning and trajectory generation; evaluation and generalization. Assign each paper one primary category and add a few search keywords. Update the index when adding or moving a paper, and verify its folder link. The `main` branch keeps the example; `shanhao` keeps actual entries.
 
 ---
 
@@ -52,17 +55,20 @@ This initial setup creates only the repository structure, empty notebooks, and t
 
 用于积累论文阅读、学术写作与科研思考的个人仓库。
 
+从[分类论文索引](papers/index.md)开始查找。本分支提供虚构示例，真实阅读记录维护在 [shanhao](https://github.com/bhsh0112/PaperReading/tree/shanhao) 分支。
+
 ## 仓库结构
 
 | 路径 | 用途 |
 | --- | --- |
+| [`papers/index.md`](papers/index.md) | 分类论文索引，含一句话概括及论文目录链接。 |
 | `papers/` | 每篇论文一个独立目录，存放论文原文与 `note.md`。 |
 | `srcs/` | 仅存放明确要求归档的源码。 |
 | `paper-writing-notebook.md` | 论文写作积累本，记录写作原句、心得与拓展想法。 |
 | `research-reflections.md` | 科研思考录，记录对科研的宏观理解与认识。 |
 | `README.md` | 仓库结构与维护约定，先英文、后中文。 |
 
-初始化时，两个目录仅包含用于保留空目录的 `.gitkeep`，两份总体文档均为空。
+本分支包含索引示例和空白示例笔记，两份总体文档保持为空。
 
 ## 论文阅读流程
 
@@ -92,6 +98,6 @@ This initial setup creates only the repository structure, empty notebooks, and t
 
 `research-reflections.md` 命名为“科研思考录”，记录用户提供的科研宏观理解与认识。整理时保留用户原意，区分用户观点与助手补充。
 
-## 初始化范围
+## 索引维护
 
-本次仅建立仓库框架、空白总体文档和本 README，不导入已有论文、阅读笔记、源码、写作条目或科研思考。
+按研究问题分为四类：视觉表征与知识迁移、驾驶推理与因果验证、规划与轨迹生成、评测与泛化。每篇归入一个主类，用少量关键词补充检索；新增或移动论文时同步更新索引并检查目录链接。`main` 保留示例，`shanhao` 维护真实条目。
