@@ -10,6 +10,7 @@ A personal repository for paper reading, academic writing, and research reflecti
 | `srcs/` | Source code explicitly requested for archiving. |
 | `paper-writing-notebook.md` | A notebook of academic writing examples and writing insights. |
 | `research-reflections.md` | Personal reflections on research, including broader perspectives and understanding. |
+| [`SKILL.md`](SKILL.md) | The evolving paper reading and recording workflow. |
 | `README.md` | Repository structure and maintenance conventions, in English followed by Chinese. |
 
 The two directories initially contain only `.gitkeep` placeholders. The two notebooks are initially empty.
@@ -42,6 +43,10 @@ Do not treat a personal extension as a claim from the source paper or assume tha
 
 Maintain `research-reflections.md` as the reader's **Research Reflections** notebook. Record broader research understanding and perspectives supplied by the reader. Preserve the reader's intended meaning and distinguish their views from assistant commentary.
 
+## Reading and recording workflow
+
+Follow [SKILL.md](SKILL.md) for the detailed workflow. Maintain it on the `shanhao` branch as the reader clarifies reading methods and recording preferences in future relevant conversations. Keep explicit conventions separate from provisional defaults. This is a repository document; saving it here alone does not install it in another client.
+
 ## Initialization scope
 
 This initial setup creates only the repository structure, empty notebooks, and this README. It does not import existing papers, notes, source code, writing entries, or research reflections.
@@ -60,6 +65,7 @@ This initial setup creates only the repository structure, empty notebooks, and t
 | `srcs/` | 仅存放明确要求归档的源码。 |
 | `paper-writing-notebook.md` | 论文写作积累本，记录写作原句、心得与拓展想法。 |
 | `research-reflections.md` | 科研思考录，记录对科研的宏观理解与认识。 |
+| [`SKILL.md`](SKILL.md) | 持续维护的论文阅读与记录工作流。 |
 | `README.md` | 仓库结构与维护约定，先英文、后中文。 |
 
 初始化时，两个目录仅包含用于保留空目录的 `.gitkeep`，两份总体文档均为空。
@@ -91,6 +97,10 @@ This initial setup creates only the repository structure, empty notebooks, and t
 ## 科研思考录
 
 `research-reflections.md` 命名为“科研思考录”，记录用户提供的科研宏观理解与认识。整理时保留用户原意，区分用户观点与助手补充。
+
+## 阅读与记录工作流
+
+详细执行方式见 [SKILL.md](SKILL.md)。后续相关交流中，根据用户明确的方法调整和记录偏好，持续在 `shanhao` 分支维护；区分已确认约定与暂定默认方法。该文件是仓库内的工作流文档，保存到仓库本身不等同于在其他客户端安装。
 
 ## 初始化范围
 
