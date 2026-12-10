@@ -2,10 +2,13 @@
 
 A personal repository for paper reading, academic writing, and research reflections.
 
+Start with the [categorized paper index](papers/index.md). This branch maintains actual reading records; the index groups papers by research question and links to each paper folder.
+
 ## Repository structure
 
 | Path | Purpose |
 | --- | --- |
+| [`papers/index.md`](papers/index.md) | Categorized paper navigation with one-sentence descriptions and folder links. |
 | `papers/` | One directory per paper, containing the original paper and `note.md`. |
 | `srcs/` | Source code explicitly requested for archiving. |
 | `paper-writing-notebook.md` | A notebook of academic writing examples and writing insights. |
@@ -13,7 +16,7 @@ A personal repository for paper reading, academic writing, and research reflecti
 | [`SKILL.md`](SKILL.md) | The evolving paper reading and recording workflow. |
 | `README.md` | Repository structure and maintenance conventions, in English followed by Chinese. |
 
-The two directories initially contain only `.gitkeep` placeholders. The two notebooks are initially empty.
+The index covers the archived papers. Notes are populated only when requested; source code is archived only on request.
 
 ## Paper reading workflow
 
@@ -47,9 +50,9 @@ Maintain `research-reflections.md` as the reader's **Research Reflections** note
 
 Follow [SKILL.md](SKILL.md) for the detailed workflow. Maintain it on the `shanhao` branch as the reader clarifies reading methods and recording preferences in future relevant conversations. Keep explicit conventions separate from provisional defaults. This is a repository document; saving it here alone does not install it in another client.
 
-## Initialization scope
+## Index maintenance
 
-This initial setup creates only the repository structure, empty notebooks, and this README. It does not import existing papers, notes, source code, writing entries, or research reflections.
+Use four research-question categories: visual representations and knowledge transfer; driving reasoning and causal validation; planning and trajectory generation; evaluation and generalization. Assign each paper one primary category and add a few search keywords. Update the index when adding or moving a paper, and verify its folder link. The `main` branch keeps the example; `shanhao` keeps actual entries.
 
 ---
 
@@ -57,10 +60,13 @@ This initial setup creates only the repository structure, empty notebooks, and t
 
 用于积累论文阅读、学术写作与科研思考的个人仓库。
 
+从[分类论文索引](papers/index.md)开始查找。本分支维护真实阅读记录，索引按研究问题分类，提供一句话概括和论文目录链接。
+
 ## 仓库结构
 
 | 路径 | 用途 |
 | --- | --- |
+| [`papers/index.md`](papers/index.md) | 分类论文索引，含一句话概括及论文目录链接。 |
 | `papers/` | 每篇论文一个独立目录，存放论文原文与 `note.md`。 |
 | `srcs/` | 仅存放明确要求归档的源码。 |
 | `paper-writing-notebook.md` | 论文写作积累本，记录写作原句、心得与拓展想法。 |
@@ -68,7 +74,7 @@ This initial setup creates only the repository structure, empty notebooks, and t
 | [`SKILL.md`](SKILL.md) | 持续维护的论文阅读与记录工作流。 |
 | `README.md` | 仓库结构与维护约定，先英文、后中文。 |
 
-初始化时，两个目录仅包含用于保留空目录的 `.gitkeep`，两份总体文档均为空。
+索引收录本分支已归档论文；阅读笔记按要求整理，源码按要求归档。
 
 ## 论文阅读流程
 
@@ -102,6 +108,6 @@ This initial setup creates only the repository structure, empty notebooks, and t
 
 详细执行方式见 [SKILL.md](SKILL.md)。后续相关交流中，根据用户明确的方法调整和记录偏好，持续在 `shanhao` 分支维护；区分已确认约定与暂定默认方法。该文件是仓库内的工作流文档，保存到仓库本身不等同于在其他客户端安装。
 
-## 初始化范围
+## 索引维护
 
-本次仅建立仓库框架、空白总体文档和本 README，不导入已有论文、阅读笔记、源码、写作条目或科研思考。
+按研究问题分为四类：视觉表征与知识迁移、驾驶推理与因果验证、规划与轨迹生成、评测与泛化。每篇归入一个主类，用少量关键词补充检索；新增或移动论文时同步更新索引并检查目录链接。`main` 保留示例，`shanhao` 维护真实条目。
