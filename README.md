@@ -17,7 +17,7 @@ Start with the [categorized paper index](papers/index.md). This branch maintains
 | [`SKILL.md`](SKILL.md) | The evolving paper reading and recording workflow. |
 | `README.md` | Repository structure and maintenance conventions, in English followed by Chinese. |
 
-The index covers the archived papers. Notes are populated only when requested; source code is archived only on request.
+The index covers archived papers and explicitly requested technical articles, with blogs labeled and counted separately. Blog originals may be saved as HTML in the same per-item directory structure. Notes are populated only when requested; source code is archived only on request.
 
 ## Paper reading workflow
 
@@ -80,7 +80,7 @@ Use research-question categories: visual representations and knowledge transfer;
 | [`SKILL.md`](SKILL.md) | 持续维护的论文阅读与记录工作流。 |
 | `README.md` | 仓库结构与维护约定，先英文、后中文。 |
 
-索引收录本分支已归档论文；阅读笔记按要求整理，源码按要求归档。
+索引收录本分支已归档论文及用户明确指定的技术文章；博客标明类型并单独统计，可在同样的独立目录结构中保存 HTML 原文。阅读笔记按要求整理，源码按要求归档。
 
 ## 论文阅读流程
 
