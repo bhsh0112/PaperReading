@@ -2,7 +2,7 @@
 
 按论文的**主要研究问题**分类，每篇只收录一次；用关键词补充交叉主题。点击论文标题进入本分支对应目录，查看原文与 `note.md`。已归档不等于已完成全文精读，空白笔记表示尚未整理。
 
-当前收录：**4 篇**。更新时间：2026-12-10。
+当前收录：**5 篇**。更新时间：2026-12-14。
 
 ## 分类导航
 
@@ -12,6 +12,7 @@
 | [驾驶推理与因果验证](#驾驶推理与因果验证) | 推理是否依赖视觉证据、是否形成因果理解？ |
 | [规划与轨迹生成](#规划与轨迹生成) | 如何表示、生成、组合和筛选驾驶轨迹？ |
 | [评测与泛化](#评测与泛化) | 高分是否来自记忆，模型能否迁移到新场景？ |
+| [智能体技能与自我改进](#智能体技能与自我改进) | 如何从执行反馈优化可复用技能与工作流程？ |
 
 ## 视觉表征与知识迁移
 
@@ -37,6 +38,12 @@
 | --- | --- | --- |
 | [Off the Driven Path: Transferable Road Understanding in Driving VLAs](off-the-driving-path/) | 用 Road-KSU 与地理隔离评测区分道路记忆和泛化，揭示驾驶得分与道路理解并不同步提升。 | VLA、Road-KSU、地理泛化 |
 
+## 智能体技能与自我改进
+
+| 论文 | 一句话概括 | 关键词 |
+| --- | --- | --- |
+| [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](skillopt/) | 冻结执行模型，以轨迹反馈、有界文本编辑和验证门控优化可复用的技能文档。 | Agent skill、文本优化、自我改进、验证门控 |
+
 ## 维护约定
 
 - 归档新论文时，同步增加标题、目录链接、一句话概括与少量关键词，并更新总数。
@@ -48,4 +55,4 @@
 
 ## 摘要核对来源
 
-一句话概括依据论文摘要及已核对的方法内容整理，详细结论以归档原文为准：[ViRA](https://arxiv.org/abs/2610.09695)、[Teaching VLMs](https://arxiv.org/abs/2611.24376)、[θ-Drive](https://hal.science/hal-05861105v1)、[Off the Driven Path](https://arxiv.org/abs/2611.33878)。
+一句话概括依据论文摘要及已核对的方法内容整理，详细结论以归档原文为准：[ViRA](https://arxiv.org/abs/2610.09695)、[Teaching VLMs](https://arxiv.org/abs/2611.24376)、[θ-Drive](https://hal.science/hal-05861105v1)、[Off the Driven Path](https://arxiv.org/abs/2611.33878)、[SkillOpt v2](https://arxiv.org/abs/2605.23904v2)。

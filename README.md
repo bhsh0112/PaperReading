@@ -57,7 +57,7 @@ Follow [SKILL.md](SKILL.md) for the detailed workflow. Maintain it on the `shanh
 
 ## Index maintenance
 
-Use four research-question categories: visual representations and knowledge transfer; driving reasoning and causal validation; planning and trajectory generation; evaluation and generalization. Assign each paper one primary category and add a few search keywords. Update the index when adding or moving a paper, and verify its folder link. The `main` branch keeps the example; `shanhao` keeps actual entries.
+Use research-question categories: visual representations and knowledge transfer; driving reasoning and causal validation; planning and trajectory generation; evaluation and generalization; agent skills and self-improvement. Assign each paper one primary category and add a few search keywords. Update the index when adding or moving a paper, and verify its folder link. The `main` branch keeps the example; `shanhao` keeps actual entries.
 
 ---
 
@@ -120,4 +120,4 @@ Use four research-question categories: visual representations and knowledge tran
 
 ## 索引维护
 
-按研究问题分为四类：视觉表征与知识迁移、驾驶推理与因果验证、规划与轨迹生成、评测与泛化。每篇归入一个主类，用少量关键词补充检索；新增或移动论文时同步更新索引并检查目录链接。`main` 保留示例，`shanhao` 维护真实条目。
+按研究问题分类：视觉表征与知识迁移、驾驶推理与因果验证、规划与轨迹生成、评测与泛化，以及智能体技能与自我改进。每篇归入一个主类，用少量关键词补充检索；新增或移动论文时同步更新索引并检查目录链接。`main` 保留示例，`shanhao` 维护真实条目。
