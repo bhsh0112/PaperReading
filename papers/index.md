@@ -2,7 +2,7 @@
 
 按阅读材料的**主要研究问题**分类，每篇只收录一次；用关键词补充交叉主题。点击论文标题进入本分支对应目录，查看原文与 `note.md`。已归档不等于已完成全文精读，空白笔记表示尚未整理。
 
-当前收录：**6 篇阅读材料（5 篇论文、1 篇技术博客）**。更新时间：2026-12-15。
+当前收录：**7 篇阅读材料（6 篇论文、1 篇技术博客）**。更新时间：2026-12-15。
 
 ## 分类导航
 
@@ -19,6 +19,7 @@
 | 论文 | 一句话概括 | 关键词 |
 | --- | --- | --- |
 | [ViRA · Do Better Visual Representations Always Lead to Better End-to-End Autonomous Driving?](vira/) | 通过视觉表征对齐研究基础模型如何改善驾驶规划，并分析对齐目标与感知监督的影响。 | VFM、表征对齐、感知监督 |
+| [GenCeption · Video Generation Models are General-Purpose Vision Learners](genception/) | 将视频生成预训练模型改造成文本指令控制的单步感知模型，以统一表示学习多种密集与稀疏视觉任务。 | 视频生成预训练、多任务感知、DiT、合成数据 |
 
 ## 驾驶推理与因果验证
 
@@ -58,4 +59,4 @@ RSIPod 已整理[阅读笔记](rsipod/note.md)，并归档[固定版本源码](.
 
 ## 摘要核对来源
 
-一句话概括依据论文摘要及已核对的方法内容整理，详细结论以归档原文为准：[ViRA](https://arxiv.org/abs/2610.09695)、[Teaching VLMs](https://arxiv.org/abs/2611.24376)、[θ-Drive](https://hal.science/hal-05861105v1)、[Off the Driven Path](https://arxiv.org/abs/2611.33878)、[SkillOpt v2](https://arxiv.org/abs/2605.23904v2)、[RSIPod 技术博客](https://haoailab.com/blogs/rsipod/)。
+一句话概括依据论文摘要及已核对的方法内容整理，详细结论以归档原文为准：[ViRA](https://arxiv.org/abs/2610.09695)、[Teaching VLMs](https://arxiv.org/abs/2611.24376)、[θ-Drive](https://hal.science/hal-05861105v1)、[Off the Driven Path](https://arxiv.org/abs/2611.33878)、[SkillOpt v2](https://arxiv.org/abs/2605.23904v2)、[RSIPod 技术博客](https://haoailab.com/blogs/rsipod/)、[GenCeption 项目与论文](https://genception.github.io/)。
