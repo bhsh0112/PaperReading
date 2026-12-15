@@ -2,7 +2,7 @@
 
 按阅读材料的**主要研究问题**分类，每篇只收录一次；用关键词补充交叉主题。点击论文标题进入本分支对应目录，查看原文与 `note.md`。已归档不等于已完成全文精读，空白笔记表示尚未整理。
 
-当前收录：**6 篇阅读材料（5 篇论文、1 篇技术博客）**。更新时间：2026-12-14。
+当前收录：**6 篇阅读材料（5 篇论文、1 篇技术博客）**。更新时间：2026-12-15。
 
 ## 分类导航
 
@@ -43,7 +43,9 @@
 | 论文 | 一句话概括 | 关键词 |
 | --- | --- | --- |
 | [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](skillopt/) | 冻结执行模型，以轨迹反馈、有界文本编辑和验证门控优化可复用的技能文档。 | Agent skill、文本优化、自我改进、验证门控 |
-| [RSIPod · Towards Live-Editable LLM Infra for RSI（技术博客）](rsipod/) | 保留 GPU 常驻状态，按修改边界热更新代码并校验、回滚，减少自动优化的实验周转时间。 | RSI、GPU 基础设施、热更新、实验验证 |
+| [RSIPod · Towards Live-Editable LLM Infra for RSI（技术博客）](rsipod/) | 按修改影响选择最小安全更新范围，复用常驻状态，并以执行检查、撤销和恢复减少 RSI 实验周转时间。 | RSI、GPU 基础设施、热更新、实验验证 |
+
+RSIPod 已整理[阅读笔记](rsipod/note.md)，并归档[固定版本源码](../srcs/rsipod/README.md)。
 
 ## 维护约定
 

@@ -33,6 +33,8 @@ For example, a paper titled *Example Paper* would use `papers/Example Paper/Exam
 
 Archive code in `srcs/` only when explicitly requested. Saving source code is not a default step of paper reading. Use descriptive subdirectory names and retain available source, version, and license information when adding code.
 
+Archived source: [RSIPod](srcs/rsipod/README.md), with a pinned source snapshot, file checksums, and license.
+
 ## Academic writing notebook
 
 Maintain `paper-writing-notebook.md` from content explicitly supplied or designated by the reader. Keep the following separate:
@@ -95,6 +97,8 @@ Use research-question categories: visual representations and knowledge transfer;
 ## 源码归档
 
 仅在用户明确要求时，将源码存入 `srcs/`。源码归档不是每次论文阅读的默认操作。添加源码时，使用含义清晰的子目录名，并保留已有的来源、版本及许可证信息。
+
+已归档源码：[RSIPod](srcs/rsipod/README.md)，含固定版本源码快照、文件校验清单与许可证。
 
 ## 论文写作积累本
 
