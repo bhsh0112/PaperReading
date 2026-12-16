@@ -10,7 +10,7 @@
 
 | 类别 | 编号 | 收录内容 | 条目数 |
 |---|---|---|---:|
-| 写作方法 | M001起 | 论证逻辑、段落组织、贡献提炼、实验叙述 | 1 |
+| 写作方法 | M001起 | 论证逻辑、段落组织、贡献提炼、实验叙述 | 2 |
 | 经典语句 | S001起 | 原句、中文理解、表达功能、可复用句式 | 1 |
 | 作图方式 | F001起 | 原图出处、原图含义、可借鉴点、可改进点 | 1 |
 | 实验设置 | E001起 | 待支撑论断、验证设计、对照条件、结果解释及边界 | 1 |
@@ -45,6 +45,55 @@
 - 只有真正固定相关条件时才写“仅改变”；存在其他变化时应如实列出。
 - “主要来自”需要分组、端点或误差分析支撑；缺少此证据时省略该句或降低表述强度。
 - 不为了句式完整而虚构替代解释；尚不能确定的部分按具体证据填写。
+
+### M002｜用“背景—问题—主张—方法—证据—意义”组织摘要
+
+日期：2026-12-16  
+来源：阅读 **Video Generation Models are General-Purpose Vision Learners（GenCeption）** 摘要后的讨论；用户指定收录。  
+参考：[论文摘要](https://arxiv.org/abs/2607.09024) · [项目主页](https://genception.github.io/) · [仓库内论文目录](papers/genception/)  
+标签：摘要、论证逻辑、研究问题、核心主张、贡献表达、证据组织
+
+#### 原始材料与用户评价
+
+用户认为这份摘要逻辑顺畅，读者容易跟随，同时能清晰识别关键内容。以下是助手对其组织方式的凝练；**英文模板为借鉴原文结构的总结，不是论文逐字原句**。
+
+#### 方法提炼
+
+摘要以 NLP 从专用模型走向通用模型的进展建立参照，提出视觉领域的对应问题，给出视频生成预训练这一主张及理由，再介绍 GenCeption，依次用任务性能、预训练对照、数据效率和泛化发现提供支持，最后回到通用视觉能力这一开篇目标。
+
+| 位置 | 写什么 | 要回答的问题 |
+| --- | --- | --- |
+| 背景 | 与核心研究问题直接相关的已有进展 | 为什么现在讨论这个问题？ |
+| 问题 | 从背景收束到一个明确的能力缺口 | 关键问题是什么？ |
+| 主张与理由 | 提前亮出作者判断及其必要依据 | 为什么这条路线值得尝试？ |
+| 方法 | 交代已有基础、核心改变和目标能力 | 具体怎样实现或检验这个判断？ |
+| 证据 | 按性能、设计依据、效率或泛化组织结果 | 为什么相信它有效、有研究价值？ |
+| 意义 | 回答开头问题，限定结论范围 | 这些结果推进了什么认识？ |
+
+可借鉴的写法：
+
+1. **每句话承担一个明确任务，并回应上一句。** 背景产生问题，问题导出主张，方法落实主张，实验支撑主张，结尾回应开头。
+2. **先交代研究判断，再介绍模型。** 让模型成为解决问题、检验判断的载体，避免用模块名称代替贡献。
+3. **方法句只保留辨识度最高的信息。** 说明从哪里出发、改变什么、实现什么；实现参数和次要模块留到正文。
+4. **不同结果支撑不同论断。** 主结果说明有效，对照解释设计依据，效率或泛化展示额外价值；不反复堆同一种“效果好”的证据。
+5. **用具体证据取代泛泛形容词。** 选取能改变读者判断的比较或数字，写清比较设置；不是把最好成绩都放进摘要。
+6. **开头与结尾闭环。** 结尾用研究结果回应最初的问题，并将意义限定在证据能够支持的范围内。
+
+#### English abstract template
+
+> Recent advances in [a relevant area] have enabled [an established capability]. What would allow [the target field] to achieve [the desired capability]? We argue that [the proposed principle or approach] offers a promising route, owing to [the key properties required for the goal]. We present [method name], which builds on [the starting point] and uses [the central mechanism] to enable [the target capability]. Experiments on [tasks or benchmarks] show [the main result relative to clearly specified baselines]. Controlled comparisons further support [the central design choice], while additional evaluations reveal [data efficiency, scaling behavior, or generalization]. Together, these findings suggest that [the approach] can support [the broader goal within the demonstrated scope].
+
+使用时替换占位内容并删去没有对应证据的句子。问题句是可选组织方式；若背景无法自然导出问题，直接陈述缺口。无需为了套用模板而引入跨领域类比。
+
+#### 适用场景与证据边界
+
+- 适合具有清晰研究主张、方法和多层证据的摘要；不是所有论文都必须具备规模趋势或涌现发现。
+- 类比只用于定义问题，不能代替目标领域的验证；提出“我们认为”后，应由方法和实验回应。
+- 控制变量对照才适合使用 `Controlled comparisons`；若同时改变规模、数据或训练方案，应换成更准确的描述。
+- 统一模型与专用模型、不同训练或评测设置的成绩应分别归属。GenCeption 的专用版本结果不能全部算作同一通才模型的能力。
+- 数据效率需写清统计口径；GenCeption 的 7–500 倍主要涉及下游训练数据，不能解释为总训练成本降低同样倍数。
+- 结尾优先使用与证据相称的 `suggest`、`support` 或 `provide a route toward`，避免从局部结果跳到普适保证。
+
 
 ## 二、经典语句
 
@@ -196,3 +245,5 @@ B、C 尽量只改变教师权重的预训练状态；A 保持学生训练预算
 2026-12-10：新增“作图方式”类别与 F001，整理 ViRA Figure 2 的含义、借鉴方式及改进建议。
 
 2026-12-10：新增 M001 中英文受控实验论证模板；新增“实验设置”栏目与 E001，记录教师知识归因的随机教师对照及适用边界。
+
+2026-12-16：新增 M002，提炼 GenCeption 摘要的论证组织方法，收录英文摘要模板及证据边界。
